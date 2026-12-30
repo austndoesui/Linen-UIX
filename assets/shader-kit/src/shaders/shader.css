@@ -1,0 +1,8 @@
+/* Import once in your global CSS. Required: without it the still and the canvas stack wrongly. */
+.shader{position:absolute;overflow:hidden;pointer-events:none;background-repeat:no-repeat;image-rendering:pixelated}
+.shader canvas{position:absolute;left:0;top:0;max-width:none;image-rendering:pixelated;opacity:0;transition:opacity .8s}
+.shader:is([data-state=live],[data-state=paused]) canvas{opacity:1}
+
+/* The auth field: the still is a fallback background of the same box, the canvas fades in over it. */
+.auth-field{inset:0;image-rendering:auto;background:url(/still/auth-field-still.webp) center bottom/cover no-repeat}
+.auth-field canvas{image-rendering:auto}

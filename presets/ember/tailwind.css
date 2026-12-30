@@ -1,0 +1,25 @@
+/* Tailwind v4. Import after tokens.css. Gives bg-app, bg-panel, text-t1, border-line, bg-accent ... */
+@theme inline {
+  --color-app: var(--lx-app);
+  --color-panel: var(--lx-panel);
+  --color-raised: var(--lx-raised);
+  --color-hover: var(--lx-hover);
+  --color-line: var(--lx-line);
+  --color-hair: var(--lx-hair);
+  --color-t1: var(--lx-t1);
+  --color-t2: var(--lx-t2);
+  --color-t3: var(--lx-t3);
+  --color-accent: var(--lx-accent);
+  --color-accent-ink: var(--lx-accent-ink);
+  --color-accent-band: var(--lx-accent-band);
+  --color-accent-text: var(--lx-accent-text);
+  --color-accent-wash: var(--lx-accent-wash);
+  --color-ok: var(--lx-ok);
+  --color-bad: var(--lx-bad);
+  --font-sans: var(--lx-sans);
+  --font-mono: var(--lx-mono);
+  --radius-s: var(--lx-radius-s);
+  --radius-m: var(--lx-radius-m);
+  --radius-l: var(--lx-radius-l);
+  --radius-xl: var(--lx-radius-xl);
+}

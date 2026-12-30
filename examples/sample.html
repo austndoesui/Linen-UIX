@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linen UIX reference page</title>
+<link rel="stylesheet" href="../presets/ember/tokens.css"><link rel="stylesheet" href="components.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="bar">
+    <h1>Projects</h1>
+    <div class="bar" style="gap:8px">
+      <button class="btn" id="theme" type="button">Switch theme</button>
+      <button class="btn primary" type="button">New project</button>
+    </div>
+  </header>
+  <section class="grid" aria-label="Summary">
+    <article class="card"><h3>Generations</h3><p class="mono" style="color:var(--lx-t1);font-size:24px;line-height:30px">42 / 50</p><p class="hint">Resets on the 1st</p></article>
+    <article class="card"><h3>Published</h3><p><span class="chip">2 live</span></p><p class="hint">Last publish 3 days ago</p></article>
+    <form class="card" onsubmit="return false"><div class="field"><label for="n">Project name</label><input id="n" placeholder="Booking app"><span class="hint">You can rename it later.</span></div><button class="btn" type="submit" disabled>Create</button></form>
+  </section>
+  <section class="card" aria-label="Recent">
+    <table><thead><tr><th>Name</th><th>Status</th><th>Edited</th></tr></thead><tbody>
+      <tr><td><a href="#a">Booking app</a></td><td class="ok">Live</td><td>Today</td></tr>
+      <tr><td><a href="#b">Pricing page</a></td><td class="bad">Failed</td><td>Yesterday</td></tr>
+    </tbody></table>
+  </section>
+</main>
+<script>document.getElementById('theme').onclick=()=>{const h=document.documentElement;h.dataset.theme=h.dataset.theme==='dark'?'light':'dark'}</script>
+</body></html>
